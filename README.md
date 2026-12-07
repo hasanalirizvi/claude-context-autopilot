@@ -10,6 +10,7 @@ Long coding or creative sessions in Claude eventually hit context limits or lose
 4. **Instant Resume:** Reads any `HANDOFF.md` and immediately executes the next step without repetitive prompting.
 
 ## Repository Structure
+
 ```text
 claude-context-autopilot/
 ├── SKILL.md                        # Core Claude Skill instructions & 4 workflow modes
@@ -19,6 +20,7 @@ claude-context-autopilot/
 │   └── session_state.py            # CLI helper to initialize & log session progress
 ├── LICENSE
 └── README.md
+```
 
 ## Get started
 
@@ -29,4 +31,26 @@ claude-context-autopilot/
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone [https://github.com/hasanalirizvi/claude-context-autopilot.git](https://github.com/hasanalirizvi/claude-context-autopilot.git) ~/.claude/skills/context-autopilot
+git clone https://github.com/hasanalirizvi/claude-context-autopilot.git ~/.claude/skills/context-autopilot
+```
+
+### 2. Install via PowerShell (Windows)
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.claude\skills"
+git clone https://github.com/hasanalirizvi/claude-context-autopilot.git "$env:USERPROFILE\.claude\skills\context-autopilot"
+```
+
+### 3. CLI State Helper (Optional)
+
+```bash
+python scripts/session_state.py init "My Project" "Ship v1"
+python scripts/session_state.py step "Completed core API setup"
+python scripts/session_state.py show
+```
+
+## Example Prompts
+- *"Plan and build a FastAPI webhook endpoint using Spec-First mode."*
+- *"Save progress and generate a HANDOFF.md so I can continue in a fresh chat."*
+- *"Resume from this HANDOFF.md and execute step 1."*
+- 
