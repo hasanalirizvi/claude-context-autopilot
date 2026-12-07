@@ -19,3 +19,14 @@ claude-context-autopilot/
 │   └── session_state.py            # CLI helper to initialize & log session progress
 ├── LICENSE
 └── README.md
+
+## Get started
+
+> [!NOTE]
+> Install this skill once globally so Claude Code and Claude Desktop can automatically detect and load `SKILL.md` across all your projects.
+
+### 1. Install via Claude Code (MacOS / Linux)
+
+```bash
+mkdir -p ~/.claude/skills
+git clone [https://github.com/hasanalirizvi/claude-context-autopilot.git](https://github.com/hasanalirizvi/claude-context-autopilot.git) ~/.claude/skills/context-autopilot
